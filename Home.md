@@ -1,5 +1,3 @@
-Welcome to the GhostZ wiki!
-
 # Items 
 
 ## <img src="https://github.com/itzTerra/GhostZ/blob/main/resources/wisp.png" height="40" align="left"> Ghost Lantern 
@@ -41,3 +39,13 @@ This form, however, does **NOT gain XP** while in the player's inventory.
 
 **(Reversible)**
 
+
+***
+
+# Commands
+
+### /ghostlantern
+
+> For setting level and xp of a Ghost Lantern. Player must hold a Ghost Lantern in hand.
+
+**Syntax:** /ghostlantern <setlevel | setxp> &lt;value>
