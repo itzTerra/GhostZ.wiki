@@ -48,4 +48,4 @@ This form, however, does **NOT gain XP** while in the player's inventory.
 
 > For setting level and xp of a Ghost Lantern. Player must hold a Ghost Lantern in hand.
 
-**Syntax:** /ghostlantern <setlevel | setxp> &lt;value>
+**Syntax:** /ghostlantern setlevel/setxp &lt;value>
