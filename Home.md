@@ -1,7 +1,7 @@
 # Items 
 
 ## <img src="https://github.com/itzTerra/GhostZ/blob/main/resources/wisp.png" height="40" align="left"> Ghost Lantern 
-an upgrade of vanilla Soul Lantern used as a very useful **lighting tool**. 
+an upgrade of vanilla Soul Lantern, a very useful **lighting tool**. 
 
 With this item, you can place small **wisps** - temporary light sources to aid you on your journey.  
 
@@ -10,7 +10,7 @@ You are limited to the number of placed wisps at one time, depending on the lant
 <img src="https://github.com/itzTerra/GhostZ/blob/main/resources/wiki/lantern_tooltip.png" height="150" align="right">
 
 ### Leveling
-Your lantern gets XP the same way as the player does - by **killing mobs** (animals, hostiles, and bosses) while in the player's inventory.  
+Lantern gets XP the same way as the player does - by **killing mobs** (animals, hostiles, and bosses) while in the player's inventory.  
 
 It has **4 levels** by default. The maximum level has a capacity of 20 wisps.
 
